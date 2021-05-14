@@ -1,0 +1,1 @@
+![Схема вариантов использования](https://disk.yandex.by/i/w-rMMXAmyKpqIg)
