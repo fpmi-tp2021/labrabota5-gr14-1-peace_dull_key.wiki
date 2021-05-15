@@ -1,1 +1,1 @@
-<img align="left" src="https://github.com/fpmi-tp2021/labrabota5-gr14-1-peace_dull_key/blob/main/scheme.png" width="150">
+<img align="left" src="https://github.com/fpmi-tp2021/labrabota5-gr14-1-peace_dull_key/blob/main/scheme.png" width="1000">
